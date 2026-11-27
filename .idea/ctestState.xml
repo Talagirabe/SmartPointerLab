@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CidrCTestProjectState">
+    <ctestState>
+      <lineNumber testId="path:CMakeLists.txt test:MemorySpan" value="20" />
+      <lineNumber testId="path:CMakeLists.txt test:MsPtr" value="20" />
+      <lineNumber testId="path:CMakeLists.txt test:ShrdPtr" value="20" />
+      <lineNumber testId="path:CMakeLists.txt test:SmrtPtr" value="20" />
+      <lineNumber testId="path:CMakeLists.txt test:UnqPtr" value="20" />
+    </ctestState>
+  </component>
+</project>
